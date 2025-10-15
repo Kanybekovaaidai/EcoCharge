@@ -28,3 +28,17 @@ Next steps:
 - Replace placeholder images/video with production assets.
 - Replace the Formspree ID with your real form ID or wire the form to another service (Netlify Forms, Formcarry, custom backend).
 - Add analytics and more detailed SEO schema (JSON-LD) if needed.
+
+Publish to GitHub:
+1. Create a new repository on GitHub (e.g., https://github.com/new) named `ecocharge-site` (or your preferred name).
+2. In PowerShell run the following from the `site` folder (replace YOUR_USERNAME and REPO_NAME):
+
+	git remote add origin https://github.com/YOUR_USERNAME/REPO_NAME.git
+	git branch -M main
+	git push -u origin main
+
+If you prefer to create the repo via GitHub CLI, install `gh` and run:
+
+	gh repo create YOUR_USERNAME/REPO_NAME --public --source=.
+
+Note: if your local branch is `master`, use `git push -u origin master` or rename it to `main` as shown above.
